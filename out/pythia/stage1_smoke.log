@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/388 [00:00<?, ?it/s]Loading weights:   0%|          | 1/388 [00:00<01:05,  5.94it/s]Loading weights:   8%|▊         | 32/388 [00:00<00:02, 142.67it/s]Loading weights:  13%|█▎        | 50/388 [00:00<00:02, 146.30it/s]Loading weights:  19%|█▊        | 72/388 [00:00<00:01, 161.09it/s]Loading weights:  25%|██▌       | 98/388 [00:00<00:01, 178.16it/s]Loading weights:  31%|███       | 120/388 [00:00<00:01, 168.33it/s]Loading weights:  37%|███▋      | 144/388 [00:00<00:01, 179.46it/s]Loading weights:  43%|████▎     | 168/388 [00:01<00:01, 165.09it/s]Loading weights:  50%|█████     | 194/388 [00:01<00:01, 153.63it/s]Loading weights:  56%|█████▌    | 216/388 [00:01<00:01, 164.46it/s]Loading weights:  60%|██████    | 234/388 [00:01<00:00, 161.34it/s]Loading weights:  65%|██████▍   | 251/388 [00:01<00:00, 155.80it/s]Loading weights:  69%|██████▉   | 267/388 [00:01<00:00, 147.92it/s]Loading weights:  73%|███████▎  | 282/388 [00:01<00:00, 141.50it/s]Loading weights:  77%|███████▋  | 297/388 [00:01<00:00, 130.75it/s]Loading weights:  80%|████████  | 311/388 [00:02<00:00, 128.30it/s]Loading weights:  84%|████████▎ | 324/388 [00:02<00:00, 109.57it/s]Loading weights:  87%|████████▋ | 336/388 [00:02<00:00, 107.55it/s]Loading weights:  93%|█████████▎| 360/388 [00:02<00:00, 120.01it/s]Loading weights:  96%|█████████▌| 372/388 [00:02<00:00, 118.88it/s]Loading weights: 100%|██████████| 388/388 [00:02<00:00, 140.87it/s]
+[17:51:21] RSS 13.2 GB, VRAM 5.8 GB: geladen: GPTNeoXForCausalLM, 23 Tokens
+[17:51:21] RSS 13.2 GB, VRAM 6.1 GB: Forward fertig in 0.6s, 33 Ebenen
+[17:51:22] RSS 13.2 GB, VRAM 6.1 GB: Backward fertig in 0.6s
+Layer 0: grad norm = 9.0209e+01
+Layer 16: grad norm = 4.0379e+00
+Layer 31: grad norm = 1.6403e+00
+Input-Embeddings: grad norm = 9.0209e+01
+PYTHIA STUFE 1 BESTANDEN

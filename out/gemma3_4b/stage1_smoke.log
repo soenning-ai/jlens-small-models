@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:  51%|█████     | 451/883 [00:00<00:00, 4479.25it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 5908.11it/s]
+text stack: 34 layers, d=2560
+forward shape: (1, 6, 2560), loss=5.758849
+embedding grad norm: 12.751348
+VRAM allocated: 9.17 GB

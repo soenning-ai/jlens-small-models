@@ -1,0 +1,72 @@
+Loading weights:   0%|          | 0/388 [00:00<?, ?it/s]Loading weights:   0%|          | 1/388 [00:00<02:30,  2.58it/s]Loading weights:   1%|          | 2/388 [00:00<01:32,  4.16it/s]Loading weights:  12%|█▏        | 48/388 [00:00<00:02, 116.32it/s]Loading weights:  17%|█▋        | 66/388 [00:00<00:03, 105.57it/s]Loading weights:  21%|██        | 81/388 [00:01<00:04, 76.44it/s] Loading weights:  24%|██▎       | 92/388 [00:01<00:05, 53.67it/s]Loading weights:  27%|██▋       | 104/388 [00:01<00:05, 54.62it/s]Loading weights:  31%|███       | 120/388 [00:02<00:04, 58.76it/s]Loading weights:  33%|███▎      | 128/388 [00:02<00:04, 55.88it/s]Loading weights:  37%|███▋      | 144/388 [00:02<00:03, 67.17it/s]Loading weights:  40%|████      | 156/388 [00:02<00:03, 69.83it/s]Loading weights:  43%|████▎     | 168/388 [00:02<00:03, 72.23it/s]Loading weights:  45%|████▌     | 176/388 [00:02<00:03, 70.62it/s]Loading weights:  47%|████▋     | 184/388 [00:02<00:03, 58.96it/s]Loading weights:  52%|█████▏    | 200/388 [00:03<00:02, 65.86it/s]Loading weights:  55%|█████▍    | 212/388 [00:03<00:02, 72.32it/s]Loading weights:  59%|█████▉    | 228/388 [00:03<00:02, 76.56it/s]Loading weights:  62%|██████▏   | 240/388 [00:03<00:01, 82.43it/s]Loading weights:  65%|██████▍   | 252/388 [00:03<00:01, 73.12it/s]Loading weights:  67%|██████▋   | 260/388 [00:03<00:01, 71.71it/s]Loading weights:  69%|██████▉   | 268/388 [00:04<00:01, 69.63it/s]Loading weights:  71%|███████   | 276/388 [00:04<00:02, 53.57it/s]Loading weights:  74%|███████▍  | 288/388 [00:04<00:01, 58.35it/s]Loading weights:  77%|███████▋  | 300/388 [00:04<00:01, 60.52it/s]Loading weights:  80%|████████  | 312/388 [00:04<00:01, 61.12it/s]Loading weights:  82%|████████▏ | 320/388 [00:04<00:01, 64.61it/s]Loading weights:  84%|████████▍ | 327/388 [00:05<00:00, 62.47it/s]Loading weights:  87%|████████▋ | 338/388 [00:05<00:00, 63.71it/s]Loading weights:  90%|████████▉ | 348/388 [00:05<00:00, 61.78it/s]Loading weights:  93%|█████████▎| 360/388 [00:05<00:00, 64.33it/s]Loading weights:  96%|█████████▌| 372/388 [00:05<00:00, 68.30it/s]Loading weights:  99%|█████████▉| 384/388 [00:05<00:00, 78.75it/s]Loading weights: 100%|██████████| 388/388 [00:05<00:00, 65.91it/s]
+Lens: JacobianLens(d_model=2560, n_prompts=5, source_layers=[0..30] (31 layers))
+
+=== 'The capital of France is' (6.1s, 2 Forwards)
+Layer  Jacobian-Lens                                          Logit-Lens
+L  0  ' etc' | ' tho' | ' <' | '\n' | ' German'              'GRect' | '        ' | 'amssymb' | 'pril' | '     '
+L  1  '.' | ' ,' | ' France' | ' Front' | ' etc'             'amssymb' | 'GRect' | '        ' | '     ' | 'pril'
+L  2  '.' | ' France' | ' ,' | ' Belgium' | ' Country'       '        ' | 'amssymb' | '     ' | 'GRect' | ' philos'
+L  3  ' France' | ' French' | '.' | ' Belgium' | ' Germany'  '        ' | '     ' | 'OOST' | 'amssymb' | 'GRect'
+L  4  ' France' | ' French' | ' Belgium' | 'France' | ' «'   'OOST' | 'borg' | '        ' | '     ' | 'pril'
+L  5  ' France' | ' French' | ' Belgium' | ' franc' | 'France' 'borg' | 'OOST' | '        ' | 'boro' | ' overnight'
+L  6  ' France' | ' ,' | ' French' | 'France' | ' Napoleon'  'OOST' | 'borg' | 'boro' | 'ense' | ' oblig'
+L  7  ' France' | ' French' | ' Belgium' | ' @' | '.'        'OOST' | 'ense' | 'boro' | 'borg' | "'s"
+L  8  ' France' | ' French' | ' Franc' | ' franc' | ' ,'     'ense' | 'OOST' | 'ander' | 'men' | "'s"
+L  9  ' France' | ' French' | ' Belgium' | ' Germany' | ' Napoleon' 'OOST' | 'ense' | 'CLUDING' | ' logistics' | 'HECK'
+L 10  ' France' | ' Belgium' | ',' | ' French' | ' Portugal' 'OOST' | 'HECK' | 'CLUDING' | ' nud' | "'s"
+L 11  ' France' | ' Belgium' | ' French' | ' Portugal' | ' Italy' ' nud' | 'OOST' | "'s" | ' paran' | 'CLUDING'
+L 12  ' France' | ' Belgium' | ' French' | 'France' | ' franc' 'OOST' | ' nud' | 'CLUDING' | ' paran' | 'HECK'
+L 13  ' France' | ' Belgium' | ' franc' | ' national' | ' French' 'OOST' | ' nud' | 'POSE' | 'OST' | 'CLUDING'
+L 14  ' France' | ' Belgium' | ' country' | ' Louisiana' | ' Lé' 'OOST' | 'CLUDING' | 'POSE' | 'CEPT' | 'HECK'
+L 15  ' France' | ' French' | ' Belgium' | 'France' | ' country' 'OOST' | 'borg' | 'CEPT' | 'CLUDING' | 'land'
+L 16  ' France' | ' French' | ' Belgium' | 'France' | ' François' 'OOST' | 'CEPT' | 'CHANT' | 'POSE' | ' logistics'
+L 17  ' France' | ' French' | 'France' | ' Paris' | ' Belgium' 'CEPT' | "'s" | ' logistics' | 'OOST' | ' till'
+L 18  ' France' | ' Paris' | ' French' | ' Belgium' | 'France' "'s" | '-' | '’' | ' is' | ' national'
+L 19  ' France' | ' Louis' | ' Paris' | ' Napoleon' | ' Fall' '-' | "'s" | ' and' | ' is' | '’'
+L 20  ' France' | ' Online' | ' Paris' | ' player' | ' map'  ',' | ' is' | ' and' | '-' | ' in'
+L 21  ' France' | ' François' | 'France' | ' French' | ' Paris' ' is' | '-' | ',' | ' and' | ' has'
+L 22  ' France' | ' François' | ' French' | "'s" | ' Paris'  ',' | '-' | ' is' | ' and' | ' in'
+L 23  '.""' | '?"' | ' ♪"' | '""' | '.\'"'                   ',' | '-' | ' and' | ' is' | ' in'
+L 24  ' was' | ' wasn' | ' had' | ' hadn' | ' could'         ',' | ' is' | ' and' | '-' | ' in'
+L 25  ' is' | ' has' | ' was' | '’' | ' comes'               ',' | ' is' | '-' | ' and' | ' in'
+L 26  '–' | '—' | ' –' | '’' | '…'                           ',' | ' is' | '-' | ' and' | ' in'
+L 27  ' is' | ' has' | ' Louis' | ' was' | ' Lakes'          ',' | ' is' | '-' | ' and' | ' in'
+L 28  ',' | '.' | ').' | '),' | '",'                         ',' | '-' | ' is' | ' and' | '\n'
+L 29  ' has' | ' was' | ' is' | ' hasn' | ' should'          ',' | ' is' | '-' | ' and' | '\n'
+L 30  ' has' | ' is' | ',' | ' was' | "'s"                   ',' | ' is' | "'s" | ' has' | '’'
+MODEL  ',' | ' is' | "'s" | ' has' | '’'
+
+=== 'A triangle has three' (1.7s, 2 Forwards)
+Layer  Jacobian-Lens                                          Logit-Lens
+L  0  ' tho' | ' ie' | ' etc' | ' alot' | " ',"              'amsbsy' | 'ibase' | '        ' | 'bolds' | 'ARRANT'
+L  1  '.' | ' *.' | '?.' | "'." | ' tho'                     'pril' | 'amsbsy' | '        ' | 'lemn' | 'ibase'
+L  2  '.' | '?.' | '?,' | '?' | '!.'                         '        ' | 'pril' | 'amssymb' | 'amsbsy' | '     '
+L  3  '.' | ' is' | '?.' | ' has' | ' \n'                    'pril' | 'ARRANT' | 'lemn' | 'amssymb' | '��'
+L  4  '.' | '?.' | '..' | '?' | ' ?'                         'pril' | 'lemn' | '=”' | 'ober' | 'amssymb'
+L  5  '.' | '\n' | '..' | ' \n' | ' Its'                     'lemn' | 'rapeutic' | 'pril' | 'ober' | ' NEVER'
+L  6  '\n' | '.' | ' been' | ' being' | ','                  ' vess' | 'HECK' | 'rette' | ' NEVER' | 'rapeutic'
+L  7  '.' | '!.' | '!' | '\n' | ','                          'ober' | 'rette' | ' vess' | ' NEVER' | 'HECK'
+L  8  '.' | '\n' | ',' | '!' | '!.'                          ' NEVER' | ' been' | ' vess' | ' branched' | 'enburg'
+L  9  ',' | '.' | '!' | ',...' | '!.'                        'HECK' | ' NEVER' | ' vess' | ' been' | 'ECT'
+L 10  ',...' | '...' | '…' | '..."' | ','                    ' been' | 'HECK' | ' NEVER' | 'ECT' | ' vess'
+L 11  '...' | '…' | '....' | '!' | ' ...'                    ' been' | 'HECK' | 'ECT' | ' NEVER' | ')}^{('
+L 12  '…' | '...' | '....' | '!' | "...'"                    ' been' | 'ECT' | ' thous' | ' vess' | 'been'
+L 13  '!' | '\n' | ' when' | ' usually' | '…'                ' been' | ' always' | ' reportedly' | 'been' | ' traditionally'
+L 14  ' when' | ' been' | ' always' | ' math' | ' matrix'    ' been' | ' always' | 'been' | ' CONTRIBUT' | ' thous'
+L 15  ' mathematic' | ' math' | ' geometry' | ' mathematical' | ' been' ' been' | ' always' | ' formed' | ' become' | 'been'
+L 16  ' mathematics' | ' mathematical' | ' math' | ' mathematic' | ' its' ' been' | ' always' | ' formed' | ' become' | 'been'
+L 17  ' triangle' | ' three' | ' triangular' | ' been' | ' triangles' ' been' | ' three' | ' tri' | ' triangle' | ' THREE'
+L 18  ' triangle' | ' been' | ' three' | ' triangles' | ' hex' ' been' | ' three' | ' triangle' | ' become' | ' its'
+L 19  ' triangle' | ' three' | ' been' | ' triangles' | ' triangular' ' been' | ' three' | ' 3' | ' triangle' | ' tri'
+L 20  ' player' | ' three' | ' triangle' | ' been' | ' players' ' three' | ' been' | ' 3' | ' two' | ' a'
+L 21  ' been' | ' triangle' | ' three' | ' geometry' | ' its' ' three' | ' been' | ' 3' | ' a' | ' two'
+L 22  ' been' | '``' | ' vertices' | ' three' | '":'         ' three' | ' been' | ' a' | ' 3' | ' two'
+L 23  ' ♪"' | '?"' | '.""' | '.](' | '"]'                    ' three' | ' a' | ' been' | ' 3' | ' two'
+L 24  ' been' | ' had' | ' wasn' | ' was' | ' length'        ' three' | ' a' | ' two' | ' 3' | ' been'
+L 25  ' been' | ' three' | ' Property' | ' Bec' | ' become'  ' three' | ' two' | ' a' | ' 3' | ' been'
+L 26  '–' | '—' | '…' | ' corners' | ' –'                    ' three' | ' a' | ' two' | ' 3' | ' been'
+L 27  ' been' | ' become' | ' triangle' | ' triangles' | ' pyram' ' three' | ' a' | ' been' | ' 3' | ' two'
+L 28  ',' | '.' | ').' | '),' | '"...'                       ' a' | ' three' | ' been' | ' two' | ' an'
+L 29  ' been' | ' three' | ' always' | ' existed' | ' appeared' ' a' | ' three' | ' been' | ' no' | ' the'
+L 30  ' three' | ' been' | ' a' | ' vertices' | ' the'       ' three' | ' a' | ' been' | ' 3' | ' no'
+MODEL  ' three' | ' been' | ' a' | ' the' | ' no'

@@ -1,0 +1,17 @@
+jlens-small-models
+Copyright 2026 Sebastian Sönning
+
+This product includes software developed by Anthropic:
+  jacobian-lens — https://github.com/anthropics/jacobian-lens
+  Licensed under the Apache License, Version 2.0.
+
+The `jlens` package is a dependency of this repository and is not vendored here.
+The scripts in scripts/ are original work built on top of its public API.
+
+The fit corpus in corpus/prompts.json is derived from the wikitext-103-raw-v1
+dataset (Salesforce/wikitext on the Hugging Face Hub), which is distributed under
+CC BY-SA 3.0. See corpus/README.md.
+
+Model weights referenced by these scripts (google/gemma-4-12B-it,
+google/gemma-3-4b-pt, EleutherAI/pythia-2.8b, Qwen/Qwen3-4B-Base, Qwen/Qwen3-4B)
+are not included and remain subject to their own licenses.

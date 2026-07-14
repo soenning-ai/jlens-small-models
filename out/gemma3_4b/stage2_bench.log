@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 11326.42it/s]
+bench finished in 4.0s: JacobianLens(d_model=2560, n_prompts=1, source_layers=[32..32] (1 layers))

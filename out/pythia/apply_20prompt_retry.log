@@ -1,0 +1,72 @@
+Loading weights:   0%|          | 0/388 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 50/388 [00:00<00:00, 459.28it/s]Loading weights:  28%|██▊       | 108/388 [00:00<00:00, 507.53it/s]Loading weights:  43%|████▎     | 168/388 [00:00<00:00, 533.27it/s]Loading weights:  59%|█████▉    | 228/388 [00:00<00:00, 528.34it/s]Loading weights:  72%|███████▏  | 281/388 [00:00<00:00, 488.34it/s]Loading weights:  85%|████████▌ | 331/388 [00:00<00:00, 448.41it/s]Loading weights:  97%|█████████▋| 377/388 [00:00<00:00, 426.23it/s]Loading weights: 100%|██████████| 388/388 [00:00<00:00, 465.86it/s]
+Lens: JacobianLens(d_model=2560, n_prompts=20, source_layers=[0..30] (31 layers))
+
+=== 'The capital of France is' (2.0s, 2 Forwards)
+Layer  Jacobian-Lens                                          Logit-Lens
+L  0  ' France' | ' French' | ' Belgium' | ' Napoleon' | ' !' 'GRect' | '        ' | 'amssymb' | 'pril' | '     '
+L  1  ' France' | ' ,' | ' French' | ' Belgium' | ' Paris'   'amssymb' | 'GRect' | '        ' | '     ' | 'pril'
+L  2  ' France' | '.' | ' French' | ' Belgium' | ' ,'        '        ' | 'amssymb' | '     ' | 'GRect' | ' philos'
+L  3  ' France' | ' French' | ' Belgium' | ' ,' | '.'        '        ' | '     ' | 'OOST' | 'amssymb' | 'GRect'
+L  4  ' France' | ' French' | ' Belgium' | ' Paris' | 'France' 'OOST' | 'borg' | '        ' | '     ' | 'pril'
+L  5  ' France' | ' ,' | ' French' | ' Belgium' | ' ;'       'borg' | 'OOST' | '        ' | 'boro' | ' overnight'
+L  6  ' ,' | ' France' | ' French' | 'France' | ' .'         'OOST' | 'borg' | 'boro' | 'ense' | ' oblig'
+L  7  ' France' | ' French' | ' Belgium' | 'France' | ' Paris' 'OOST' | 'ense' | 'boro' | 'borg' | "'s"
+L  8  ' France' | ' French' | ' ,' | 'France' | ' Belgium'   'ense' | 'OOST' | 'ander' | 'men' | "'s"
+L  9  ' France' | ' French' | ' Belgium' | 'France' | ' Franc' 'OOST' | 'ense' | 'CLUDING' | ' logistics' | 'HECK'
+L 10  ' France' | ' Belgium' | ' French' | 'France' | ' Portugal' 'OOST' | 'HECK' | 'CLUDING' | ' nud' | "'s"
+L 11  ' France' | ' Belgium' | ' French' | 'France' | ' Spain' ' nud' | 'OOST' | "'s" | ' paran' | 'CLUDING'
+L 12  ' France' | ' Belgium' | 'France' | ' French' | ' Franc' 'OOST' | ' nud' | 'CLUDING' | ' paran' | 'HECK'
+L 13  ' France' | ' Belgium' | ' Paris' | ' Lé' | ' French'  'OOST' | ' nud' | 'POSE' | 'OST' | 'CLUDING'
+L 14  ' France' | ' Belgium' | ' Lé' | ' Portugal' | ' Louisiana' 'OOST' | 'CLUDING' | 'POSE' | 'CEPT' | 'HECK'
+L 15  ' France' | ' Belgium' | ' French' | 'France' | ' Paris' 'OOST' | 'borg' | 'CEPT' | 'CLUDING' | 'land'
+L 16  ' France' | ' Belgium' | 'France' | ' French' | ' Paris' 'OOST' | 'CEPT' | 'CHANT' | 'POSE' | ' logistics'
+L 17  ' France' | ' French' | ' Paris' | ' Belgium' | 'France' 'CEPT' | "'s" | ' logistics' | 'OOST' | ' till'
+L 18  ' France' | ' Paris' | ' French' | 'Paris' | ' Belgium' "'s" | '-' | '’' | ' is' | ' national'
+L 19  ' France' | ' Paris' | ' Louis' | ' Napoleon' | ' French' '-' | "'s" | ' and' | ' is' | '’'
+L 20  ' France' | ' Paris' | ' Napoleon' | ' Online' | '’'   ',' | ' is' | ' and' | '-' | ' in'
+L 21  ' France' | ' François' | ' is' | ' has' | ' French'   ' is' | '-' | ',' | ' and' | ' has'
+L 22  ' France' | ' François' | "'s" | ' has' | ' French'    ',' | '-' | ' is' | ' and' | ' in'
+L 23  ' has' | ' is' | ' Lé' | ' consists' | '?"'            ',' | '-' | ' and' | ' is' | ' in'
+L 24  ' has' | ' hasn' | ' is' | ' isn' | 'has'              ',' | ' is' | ' and' | '-' | ' in'
+L 25  ' is' | ' has' | ' was' | ' will' | ' isn'             ',' | ' is' | '-' | ' and' | ' in'
+L 26  ' is' | '—' | ' has' | '’' | '–'                       ',' | ' is' | '-' | ' and' | ' in'
+L 27  ' is' | ' has' | ' François' | ' was' | ' isn'         ',' | ' is' | '-' | ' and' | ' in'
+L 28  ',' | '.' | ' is' | ' has' | '),'                      ',' | '-' | ' is' | ' and' | '\n'
+L 29  ' has' | ' is' | ' was' | ' hasn' | ' isn'             ',' | ' is' | '-' | ' and' | '\n'
+L 30  ' has' | ' is' | ',' | ' was' | "'s"                   ',' | ' is' | "'s" | ' has' | '’'
+MODEL  ',' | ' is' | "'s" | ' has' | '’'
+
+=== 'A triangle has three' (1.4s, 2 Forwards)
+Layer  Jacobian-Lens                                          Logit-Lens
+L  0  ' english' | ' etc' | ' !' | ' also' | ' ie'           'amsbsy' | 'ibase' | '        ' | 'bolds' | 'ARRANT'
+L  1  '…' | '...' | ' magic' | '.' | ' Its'                  'pril' | 'amsbsy' | '        ' | 'lemn' | 'ibase'
+L  2  '.' | '?' | ' is' | '?.' | '.('                        '        ' | 'pril' | 'amssymb' | 'amsbsy' | '     '
+L  3  '.' | ' is' | ' has' | '..' | ' been'                  'pril' | 'ARRANT' | 'lemn' | 'amssymb' | '��'
+L  4  '.' | '..' | '...' | '…' | ' ...'                      'pril' | 'lemn' | '=”' | 'ober' | 'amssymb'
+L  5  '.' | '..' | '\n' | ' ,' | '...'                       'lemn' | 'rapeutic' | 'pril' | 'ober' | ' NEVER'
+L  6  '\n' | ' ,' | '.' | ' been' | ' of'                    ' vess' | 'HECK' | 'rette' | ' NEVER' | 'rapeutic'
+L  7  '.' | '\n' | ',' | '?' | '!'                           'ober' | 'rette' | ' vess' | ' NEVER' | 'HECK'
+L  8  '\n' | '.' | ',' | '...' | '?'                         ' NEVER' | ' been' | ' vess' | ' branched' | 'enburg'
+L  9  '…' | ',...' | '...' | '.' | ','                       'HECK' | ' NEVER' | ' vess' | ' been' | 'ECT'
+L 10  '...' | '…' | ',...' | '..."' | ' […]'                 ' been' | 'HECK' | ' NEVER' | 'ECT' | ' vess'
+L 11  '…' | '...' | ' […]' | ',...' | '....'                 ' been' | 'HECK' | 'ECT' | ' NEVER' | ')}^{('
+L 12  '…' | '...' | ' […]' | '....' | "...'"                 ' been' | 'ECT' | ' thous' | ' vess' | 'been'
+L 13  '!' | '…' | ' been' | '...' | '\n'                     ' been' | ' always' | ' reportedly' | 'been' | ' traditionally'
+L 14  ' been' | ' always' | '!' | ' its' | ' symbol'         ' been' | ' always' | 'been' | ' CONTRIBUT' | ' thous'
+L 15  ' been' | ' geometry' | ' math' | ' always' | ' symbol' ' been' | ' always' | ' formed' | ' become' | 'been'
+L 16  ' math' | ' mathematics' | ' geometry' | ' been' | ' mathematical' ' been' | ' always' | ' formed' | ' become' | 'been'
+L 17  ' triangle' | ' been' | ' three' | ' triangles' | ' triangular' ' been' | ' three' | ' tri' | ' triangle' | ' THREE'
+L 18  ' triangle' | ' been' | ' triangles' | ' three' | 'been' ' been' | ' three' | ' triangle' | ' become' | ' its'
+L 19  ' triangle' | ' been' | ' three' | ' triangles' | ' triangular' ' been' | ' three' | ' 3' | ' triangle' | ' tri'
+L 20  ' been' | ' triangle' | ' three' | ' vertices' | ' player' ' three' | ' been' | ' 3' | ' two' | ' a'
+L 21  ' been' | ' triangle' | ' three' | ' vertices' | 'been' ' three' | ' been' | ' 3' | ' a' | ' two'
+L 22  ' been' | ' vertices' | ' three' | ' got' | ' become'  ' three' | ' been' | ' a' | ' 3' | ' two'
+L 23  ' been' | ' vertices' | ' become' | ' triangle' | '?"' ' three' | ' a' | ' been' | ' 3' | ' two'
+L 24  ' been' | ' has' | ' lately' | ' hasn' | 'been'        ' three' | ' a' | ' two' | ' 3' | ' been'
+L 25  ' been' | ' three' | ' become' | ' vertices' | ' properties' ' three' | ' two' | ' a' | ' 3' | ' been'
+L 26  ' been' | ' vertices' | ' corners' | ' become' | ' edges' ' three' | ' a' | ' two' | ' 3' | ' been'
+L 27  ' been' | ' become' | ' triangles' | ' triangle' | ' vertices' ' three' | ' a' | ' been' | ' 3' | ' two'
+L 28  '.' | ',' | ' been' | '...' | '."'                     ' a' | ' three' | ' been' | ' two' | ' an'
+L 29  ' been' | ' triangles' | ' angles' | ' always' | ' three' ' a' | ' three' | ' been' | ' no' | ' the'
+L 30  ' been' | ' three' | ' a' | ' vertices' | ' the'       ' three' | ' a' | ' been' | ' 3' | ' no'
+MODEL  ' three' | ' been' | ' a' | ' the' | ' no'

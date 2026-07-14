@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 285/398 [00:00<00:00, 2831.57it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 2954.23it/s]
+done: 'I am'
+done: 'My name is'
+done: 'I am an AI assistant'
+done: 'I am an AI assistant created by'
+done: 'I was created by'
+done: 'This assistant is'
+done: 'The model is'
+done: 'Who am I?'
+saved: out/qwen3_4b_base/identity_battery_20prompt.json
